@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Valentine for Dimplee 💗</title>
+</head>
+
+<body><audio autoplay="" loop="">
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+    <div id="quiz">
+        <h1>Hey Dimplee 💗</h1>
+        <div>👑 Barbie vibes only&hellip; are you ready?</div>
+        <div>💖 Lets make our story memorable</div>
+        <div>✨ Do I make you smile?</div>
+        <div>🌹 Will you be my Valentine?</div><button id="yesBtn">Yes 💕</button> <button id="noBtn">No 🙈</button>
+    </div>
+    <div id="final">
+        <h1>Yayyyy 💖👑</h1>
+        <p>Dear Dimplee 💗<br><br>You are my favorite smile, my comfort place, and the prettiest part of my days 🌸<br><br>With you, even normal moments feel magical ✨<br><br>Happy Valentine&rsquo;s Day, my Barbie Queen 👑💕</p>
+        <div>With all my heart 💖<br><strong>&mdash; From your Mad Maan 💗</strong></div>
+        <div>
+            <p>📲 Scan &amp; revisit this moment</p><img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=ShareThisValentineWithLove" alt="QR Code">
+        </div>
+    </div>
+    <script>
+        function moveNo() {
+            const noBtn = document.getElementById("noBtn");
+            const x = Math.random() * 280;
+            const y = Math.random() * 200;
+            noBtn.style.left = x + "px";
+            noBtn.style.top = y + "px";
+        }
+        
+        function showFinal() {
+            document.getElementById("quiz").style.display = "none";
+            document.getElementById("final").style.display = "block";
+        }
+        
+        // Floating Hearts Generator
+        setInterval(() => {
+            const heart = document.createElement("div");
+            heart.className = "heart";
+            heart.innerHTML = "💖";
+            heart.style.left = Math.random() * 100 + "vw";
+            heart.style.animationDuration = (Math.random() * 3 + 4) + "s";
+            document.body.appendChild(heart);
+        
+            setTimeout(() => heart.remove(), 6000);
+        }, 400);
+    </script>
+</body>
+
+</html>
